@@ -13,21 +13,21 @@ a,
 .main-footer .address-widget .list-info li,
 .main-header .cart-product .inner h3 a:hover,
 .main-header .cart-product .inner .cross-icon:hover,
-.main-menu .navigation > li > ul > li > ul > li > a:before,
-.main-menu .navigation > li > ul > li > ul > li:hover > a,
-.main-menu .navigation > li > ul > li > a:before,
-.main-menu .navigation > li > ul > li:hover > a,
+.main-menu .navigation>li>ul>li>ul>li>a:before,
+.main-menu .navigation>li>ul>li>ul>li:hover>a,
+.main-menu .navigation>li>ul>li>a:before,
+.main-menu .navigation>li>ul>li:hover>a,
 .banner-section .left-sidebar-info .social-box li a:hover,
-.sticky-header .main-menu .navigation > li:hover > a,
-.sticky-header .main-menu .navigation > li.current > a,
+.sticky-header .main-menu .navigation>li:hover>a,
+.sticky-header .main-menu .navigation>li.current>a,
 .main-header .cart-box .cart-panel .btns-boxed li a:hover,
 .about-section .lower-section .title-column .title,
 .fact-counter .column .inner .count-outer .count-text,
 .team-block-three .inner-box:hover .lower-content .designation,
 .team-block-three .inner-box:hover .lower-content h5 a,
 .main-header.header-style-four .info-box .icon-box,
-.main-header.header-style-four .main-menu .navigation > li:hover > a,
-.main-header.header-style-four .main-menu .navigation > li.current > a,
+.main-header.header-style-four .main-menu .navigation>li:hover>a,
+.main-header.header-style-four .main-menu .navigation>li.current>a,
 .main-header.header-style-four .cart-box .cart-box-btn,
 .banner-section-four .content-column .title span,
 .about-section-two .content-column h3,
@@ -45,7 +45,8 @@ a,
 .gallery-block .inner-box:hover .lower-box h5 a,
 .about-section .lower-section .title-column .inner-column h2 span,
 .about-section .upper-section .content-column .signature-box .phone,
-.team-section .owl-nav .owl-prev, .team-section .owl-nav .owl-next,
+.team-section .owl-nav .owl-prev,
+.team-section .owl-nav .owl-next,
 .team-block .inner-box .lower-content .designation,
 .testimonial-section .carousel-column .owl-nav .owl-prev:hover,
 .testimonial-section .carousel-column .owl-nav .owl-next:hover,
@@ -53,8 +54,8 @@ a,
 .news-block .inner-box:hover .image .post-date span,
 .main-footer .logo-widget .social-box li a:hover,
 .header-style-two .cart-box .cart-box-btn,
-.header-style-two .main-menu .navigation > li:hover > a,
-.header-style-two .main-menu .navigation > li.current > a,
+.header-style-two .main-menu .navigation>li:hover>a,
+.header-style-two .main-menu .navigation>li.current>a,
 .feature-block .inner-box .icon,
 .feature-block .inner-box:hover h5 a,
 .service-block-two .inner-box h6 span i,
@@ -110,13 +111,15 @@ a,
 .blog-detail .post-share-options .tags span,
 .btn-style-nine:hover,
 .team-block-three .inner-box .lower-content .designation,
-.related-projects-section .owl-nav .owl-prev, .related-projects-section .owl-nav .owl-next,
-.coming-soon .emailed-form .form-group input[type="submit"], .coming-soon .emailed-form button,
+.related-projects-section .owl-nav .owl-prev,
+.related-projects-section .owl-nav .owl-next,
+.coming-soon .emailed-form .form-group input[type="submit"],
+.coming-soon .emailed-form button,
 .gallery-block-three .inner-box .overlay-box .overlay-lower-content h5 a,
 .gallery-section-two .carousel-column .inner-column .owl-nav .owl-prev:hover,
 .gallery-section-two .carousel-column .inner-column .owl-nav .owl-next:hover,
-.team-block-two .inner-box .image .content-box .social-box li a:hover{
-	color:#ff3737;
+.team-block-two .inner-box .image .content-box .social-box li a:hover {
+	color: #00aeef;
 }
 
 /* Background Color */
@@ -193,7 +196,8 @@ a,
 .btn-style-nine,
 .banner-section-four .owl-dots .owl-dot.active,
 .banner-section-four .owl-dots .owl-dot:hover,
-.styled-pagination li.active a, .styled-pagination li:hover a,
+.styled-pagination li.active a,
+.styled-pagination li:hover a,
 .gallery-detail-section .big-image .gallery-post-content h3,
 .blog-detail .inner-box .image .post-date,
 .process-block .inner-box .icon-box .number,
@@ -206,30 +210,35 @@ a,
 .service-block-four .inner-box .image .price-tag,
 .service-block-four .inner-box .image .take-service,
 .blog-detail .inner-box .lower-content .social-box,
-.sidebar .service-list li a:hover, .sidebar .service-list li.current a,
-.appointment-form .form-group .check-box input[type="checkbox"]:checked + label:before,
-.blog-section-three .owl-nav .owl-prev:hover, .blog-section-three .owl-nav .owl-next:hover,
-.gallery-block-three .inner-box .overlay-box .overlay-lower-content h5:hover::before{
-	background-color:#ff3737;
+.sidebar .service-list li a:hover,
+.sidebar .service-list li.current a,
+.appointment-form .form-group .check-box input[type="checkbox"]:checked+label:before,
+.blog-section-three .owl-nav .owl-prev:hover,
+.blog-section-three .owl-nav .owl-next:hover,
+.gallery-block-three .inner-box .overlay-box .overlay-lower-content h5:hover::before {
+	background-color: #0F172A;
 }
 
 .sidebar .popular-posts .post .post-thumb .overlay-box,
-.call-to-action-section-two .inner-container:before{
-	background-color:rgba(255,55,55,0.90);
+.call-to-action-section-two .inner-container:before {
+	background-color: rgba(15, 23, 42, 0.90);
 }
 
-.testimonial-section .image-column .column-title h3:before{
-	background: #ff3737;
-	background: -webkit-linear-gradient(to right, #ff3737 0%, #222223 100%);
-	background: -moz-linear-gradient(to right, #ff3737 0%, #222223 100%);
-	background: linear-gradient(to right, #ff3737 0%, #222223 100%);
+.testimonial-section .image-column .column-title h3:before {
+	background: #0F172A;
+	background: -webkit-linear-gradient(to right, #0F172A 0%, #222223 100%);
+	background: -moz-linear-gradient(to right, #0F172A 0%, #222223 100%);
+	background: linear-gradient(to right, #0F172A 0%, #222223 100%);
 }
 
-.ui-state-active, .ui-widget-content .ui-state-active,
-.ui-widget-header .ui-state-active, a.ui-button:active,
-.ui-button:active, .ui-button.ui-state-active:hover{
-	background-color:#ff3737;
-	border-color:#ff3737;
+.ui-state-active,
+.ui-widget-content .ui-state-active,
+.ui-widget-header .ui-state-active,
+a.ui-button:active,
+.ui-button:active,
+.ui-button.ui-state-active:hover {
+	background-color: #0F172A;
+	border-color: #0F172A;
 }
 
 /* Border Color */
@@ -260,15 +269,19 @@ a,
 .single-product-item .img-holder,
 .blog-detail .inner-box .lower-content blockquote,
 .cart-section .apply-coupon .form-group input[type="text"],
-.styled-pagination li.active a, .styled-pagination li:hover a,
-.sidebar .service-list li a:hover, .sidebar .service-list li.current a,
-.appointment-form .form-group input[type="checkbox"]:checked + label,
-.appointment-form .form-group .check-box input[type="checkbox"]:checked + label:before,
+.styled-pagination li.active a,
+.styled-pagination li:hover a,
+.sidebar .service-list li a:hover,
+.sidebar .service-list li.current a,
+.appointment-form .form-group input[type="checkbox"]:checked+label,
+.appointment-form .form-group .check-box input[type="checkbox"]:checked+label:before,
 .testimonial-section .carousel-column .owl-nav .owl-prev:hover,
 .testimonial-section .carousel-column .owl-nav .owl-next:hover,
-.related-projects-section .owl-nav .owl-prev, .related-projects-section .owl-nav .owl-next,
-.appointment-form .form-group .radio-box input[type="radio"]:checked + label:before,
-.blog-section-three .owl-nav .owl-prev:hover, .blog-section-three .owl-nav .owl-next:hover,
+.related-projects-section .owl-nav .owl-prev,
+.related-projects-section .owl-nav .owl-next,
+.appointment-form .form-group .radio-box input[type="radio"]:checked+label:before,
+.blog-section-three .owl-nav .owl-prev:hover,
+.blog-section-three .owl-nav .owl-next:hover,
 .gallery-section-two .carousel-column .inner-column .owl-nav .owl-prev:hover,
 .gallery-section-two .carousel-column .inner-column .owl-nav .owl-next:hover,
 .faq-form .form-group input[type="text"]:focus,
@@ -280,21 +293,21 @@ a,
 .shop-form textarea:focus,
 .styled-form input:focus,
 .styled-form select:focus,
-.styled-form textarea:focus{
-	border-color:#ff3737;
+.styled-form textarea:focus {
+	border-color: #0F172A;
 }
 
 .banner-section-five .content-column .title:before,
 .banner-section-two .content-column .title:before,
-.main-header.header-style-one .nav-outer:before{
-	border-top-color:#ff3737;
+.main-header.header-style-one .nav-outer:before {
+	border-top-color: #0F172A;
 }
 
-.header-style-three .nav-outer:before{
-	border-bottom-color:#ff3737;
+.header-style-three .nav-outer:before {
+	border-bottom-color: #0F172A;
 }
 
 .price-block .inner-box .pattern-layer,
-.about-section .pattern-layer-three{
+.about-section .pattern-layer-three {
 	filter: grayscale(100%);
 }
