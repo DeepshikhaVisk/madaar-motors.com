@@ -4778,7 +4778,7 @@ img {
 	font-size: 28px;
 	color: #000000;
 	cursor: pointer;
-	margin-top: 9px;
+	margin-top: 0px;
 	margin-left: 30px;
 }
 
@@ -16077,4 +16077,55 @@ img {
 
 .rtl .feature-block-two .inner-box h5:after {
 	display: none;
+}
+
+/* Original header-lower chhupao (sirf JS ke liye rakha hai) */
+.main-header .header-lower {
+	display: none !important;
+}
+
+/* Sticky header hamesha visible */
+.main-header .sticky-header {
+	position: relative;
+	top: 0;
+	left: 0;
+	width: 100%;
+	opacity: 1;
+	visibility: visible;
+	transform: none;
+	background: #fff;
+	z-index: 999;
+}
+
+.main-header .sticky-header .outer-box {
+	float: right;
+}
+
+/* Desktop: toggler chhupao, menu dikhao */
+@media only screen and (min-width: 1024px) {
+	.main-header .mobile-nav-toggler {
+		display: none;
+	}
+
+	.main-header .sticky-header .main-menu {
+		display: block;
+	}
+}
+
+/* Mobile: menu chhupao, toggler dikhao */
+@media only screen and (max-width: 1023px) {
+	.main-header .sticky-header .main-menu {
+		display: none;
+	}
+
+	.main-header .mobile-nav-toggler {
+		display: block;
+		position: relative;
+		top: 0;
+		font-size: 32px;
+		line-height: 1;
+		padding: 22px 0;
+		color: #000;
+		cursor: pointer;
+	}
 }
